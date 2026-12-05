@@ -47,12 +47,19 @@ body.dark {
   justify-content: space-between;
   padding: 0 max(18px, calc((100% - 1180px) / 2));
   border-bottom: 1px solid var(--line);
-  background: rgba(255,250,245,.92);
-  backdrop-filter: blur(10px);
-  transition: box-shadow .3s, background .3s;
+  background: rgba(248,215,227,.04);
+  backdrop-filter: blur(5px);
+  transition: box-shadow .3s, background .3s, backdrop-filter .3s;
 }
-.dark .navbar { background: rgba(27,17,26,.96); }
-.navbar.scrolled { box-shadow: 0 12px 35px rgba(53,21,47,.10); }
+.dark .navbar { background: rgba(27,17,26,.08); }
+.navbar.scrolled {
+  background: rgba(248,215,227,.02);
+  backdrop-filter: blur(6px) saturate(115%);
+  box-shadow: 0 12px 35px rgba(53,21,47,.10);
+}
+.dark .navbar.scrolled {
+  background: rgba(27,17,26,.05);
+}
 .brand {
   color: var(--text);
   text-decoration: none;
