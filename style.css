@@ -60,6 +60,21 @@ body.dark {
 .dark .navbar.scrolled {
   background: rgba(27,17,26,.05);
 }
+.navbar:has(.nav-link.active[href="#portfolio"]) .brand,
+.navbar:has(.nav-link.active[href="#portfolio"]) .brand span,
+.navbar:has(.nav-link.active[href="#portfolio"]) .nav-link,
+.navbar:has(.nav-link.active[href="#contact"]) .brand,
+.navbar:has(.nav-link.active[href="#contact"]) .brand span,
+.navbar:has(.nav-link.active[href="#contact"]) .nav-link {
+  color: #fff1f6;
+  background-image: none;
+  -webkit-text-fill-color: #fff1f6;
+  text-shadow: 0 1px 3px rgba(53,21,47,.95);
+}
+.navbar:has(.nav-link.active[href="#portfolio"]) .nav-link.active::after,
+.navbar:has(.nav-link.active[href="#contact"]) .nav-link.active::after {
+  background: #fff1f6;
+}
 .brand {
   color: var(--text);
   text-decoration: none;
@@ -128,7 +143,7 @@ body.dark {
 #skills .badge { color: #392633; background: #fffafd; border-color: #e8cad8; }
 #skills .badge span { color: #6d2c5f; }
 #skills .badge p { color: #765d70; }
-#experience { background: linear-gradient(135deg, rgba(197,122,169,.48), rgba(109,44,95,.42)); }
+#experience { background: linear-gradient(135deg, rgba(248,215,227,.70), rgba(197,122,169,.60)); }
 #experience .eyebrow { color: #552047; }
 #portfolio {
   color: #fff8fb;
@@ -154,7 +169,7 @@ body.dark #skills .badge span { color: #6d2c5f; }
 body.dark #skills .badge p { color: #765d70; }
 body.dark #skills .eyebrow, body.dark #skills .section-heading h2 span { color: #f0cadd; }
 body.dark #skills .skills-subheading { color: #f8edf3; }
-body.dark #experience { background: linear-gradient(135deg, rgba(65,35,58,.62), rgba(109,44,95,.68)); }
+body.dark #experience { background: linear-gradient(135deg, rgba(109,44,95,.52), rgba(197,122,169,.65)); }
 body.dark #portfolio { color: #f8edf3; background: linear-gradient(135deg, rgba(53,21,47,.68), rgba(93,40,82,.74)); }
 body.dark #portfolio .eyebrow, body.dark #portfolio .section-heading h2 span { color: #f0cadd; }
 body.dark #portfolio .filter-button { color: #f8edf3; border-color: rgba(248,237,243,.4); }
