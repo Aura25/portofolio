@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio digital Aura Nazwa, mahasiswa Teknologi Informasi dengan minat pada analisis sistem dan desain UI/UX.">
+  <title>Aura Nazwa | Digital CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <a class="brand" href="#home" aria-label="Kembali ke Beranda">
+      <span>A</span>URA
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="navMenu" aria-label="Navigasi utama">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About Me</a>
+      <a class="nav-link" href="#education">Education</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#experience">Experience</a>
+      <a class="nav-link" href="#portfolio">Portfolio</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">☾</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Aura Nazwa<br><span>Mahasiswa TIF</span></h1>
+        <p class="typed-line">Saya <span id="typedText"></span><span class="cursor">|</span></p>
+        <p class="hero-description">Mahasiswa Teknologi Informasi yang tertarik pada analisis sistem, pengembangan web, desain antarmuka, dan solusi digital kreatif.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#portfolio">Lihat Portfolio <span>↗</span></a>
+          <a class="button secondary" href="#contact">Hubungi Saya</a>
+        </div>
+        <div class="socials" aria-label="Media sosial">
+          <a href="https://github.com/Aura25" target="_blank" rel="noopener noreferrer" title="GitHub Aura Nazwa">GH</a>
+          <a href="https://instagram.com/auranazwa_25" target="_blank" rel="noopener noreferrer" title="Instagram Aura Nazwa">IG</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="photo-frame">
+          <img src="assets/profile.jpg" alt="Foto profil Aura Nazwa">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">INTRODUCTION</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <p class="quote">“Mengubah ide menjadi pengalaman digital yang sederhana, menarik, dan bermanfaat.”</p>
+        </div>
+        <div class="about-text reveal">
+          <p>Saya Aura Nazwa, mahasiswa Program Studi Teknologi Informasi Universitas Teuku Umar. Saya tertarik untuk menganalisis kebutuhan sistem, scraping data, Social Network Analysis, dan merancang UI/UX yang membantu menghasilkan solusi digital yang mudah dipahami serta nyaman digunakan.</p>
+          <div class="quick-facts">
+            <div><strong>25 Apr</strong><span>Tanggal Lahir</span></div>
+            <div><strong>07</strong><span>Keahlian Utama</span></div>
+            <div><strong>UTU</strong><span>Universitas</span></div>
+          </div>
+          <dl class="personal-details">
+            <div><dt>Tanggal lahir</dt><dd>25 April 2005</dd></div>
+            <div><dt>Alamat</dt><dd>Pematang Setrak, Dusun 1</dd></div>
+          </dl>
+          <div class="hobbies">
+            <h3>Hobi &amp; Minat</h3>
+            <ul class="hobby-list">
+              <li>Membaca</li>
+              <li>Eksplorasi kuliner</li>
+              <li>Traveling</li>
+              <li>Menulis</li>
+              <li>Bermain game</li>
+              <li>Editing video</li>
+              <li>Belajar hal baru, terutama terkait teknologi dan desain</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ACADEMIC JOURNEY</p>
+        <h2>Education</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-year">Kuliah (2023 — SEKARANG)</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span>PERGURUAN TINGGI</span>
+            <h3>Universitas Teuku Umar</h3>
+            <p>Program Studi Teknologi Informasi</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-year">SMK (2020 — 2023)</div>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span>SEKOLAH MENENGAH KEJURUAN</span>
+            <h3>SMK Negeri 1 Teluk Mengkudu</h3>
+            <p>Teknik Komputer dan Jaringan (TKJ)</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHAT I CAN DO</p>
+        <h2>My <span>Skills</span></h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-group reveal">
+          <h3 class="skills-subheading">Digital Skills</h3>
+          <div class="skill-badges">
+            <article class="badge">
+              <span>01</span>
+              <strong>Analisis Kebutuhan Sistem</strong>
+              <p>Mahir menyusun alur sistem seperti DFD, ERD, dan use case, serta menentukan kebutuhan fungsional dan nonfungsional.</p>
+            </article>
+            <article class="badge">
+              <span>02</span>
+              <strong>Pengembangan Web (Web Development)</strong>
+              <p>Menguasai dasar pengembangan halaman dan logika website menggunakan HTML, CSS, dan PHP.</p>
+            </article>
+            <article class="badge">
+              <span>03</span>
+              <strong>Desain UI/UX</strong>
+              <p>Membuat desain antarmuka menggunakan Canva dan Figma.</p>
+            </article>
+            <article class="badge">
+              <span>04</span>
+              <strong>Scraping Data</strong>
+              <p>Mahir mengambil dan mengolah data menggunakan Google Colab.</p>
+            </article>
+            <article class="badge">
+              <span>05</span>
+              <strong>Social Network Analysis</strong>
+              <p>Mahir menggunakan Gephi untuk menganalisis hubungan dan interaksi sosial antara satu aktor dengan aktor lainnya.</p>
+            </article>
+            <article class="badge">
+              <span>06</span>
+              <strong>Microsoft Office</strong>
+              <p>Mahir menggunakan Microsoft Word, Excel, dan PowerPoint.</p>
+            </article>
+            <article class="badge">
+              <span>07</span>
+              <strong>Augmented Reality (AR)</strong>
+              <p>Mampu membuat objek 3D menggunakan Blender dan mengimplementasikannya di Unity.</p>
+            </article>
+          </div>
+        </div>
+        <div class="skills-group reveal">
+          <h3 class="skills-subheading">Personal Skills</h3>
+          <div class="skill-badges personal-skill-badges">
+            <article class="badge">
+              <span>01</span>
+              <strong>Teamwork</strong>
+              <p>Mampu bekerja sama dengan tim untuk mencapai tujuan bersama.</p>
+            </article>
+            <article class="badge">
+              <span>02</span>
+              <strong>Problem Solving</strong>
+              <p>Mampu menganalisis masalah dan mencari solusi yang sesuai.</p>
+            </article>
+            <article class="badge">
+              <span>03</span>
+              <strong>Komunikasi</strong>
+              <p>Mampu berkomunikasi dengan baik dalam bekerja maupun berkolaborasi.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GROWTH &amp; PROGRESS</p>
+        <h2>Experience &amp; <span>Achievement</span></h2>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card reveal">
+          <span class="card-number">01</span>
+          <h3>Organisasi SMK</h3>
+          <p>Menjabat sebagai Wakil Ketua OSIS serta aktif dalam Pramuka, Paskibra, dan OSIS di SMK Negeri 1 Teluk Mengkudu.</p>
+          <small>SMK NEGERI 1 TELUK MENGKUDU</small>
+        </article>
+        <article class="experience-card reveal">
+          <span class="card-number">02</span>
+          <h3>Organisasi Kampus</h3>
+          <p>Aktif mengikuti Himpunan Mahasiswa TIF (HIMATIF) dan UKM Bahasa selama perkuliahan.</p>
+          <small>UNIVERSITAS TEUKU UMAR</small>
+        </article>
+        <article class="experience-card reveal">
+          <span class="card-number">03</span>
+          <h3>KKN Kolaborasi</h3>
+          <p>Terpilih sebagai salah satu dari 6 mahasiswa yang lolos KKN Kolaborasi Indonesia–Malaysia–Thailand.</p>
+          <small>PRESTASI</small>
+        </article>
+        <article class="experience-card reveal">
+          <span class="card-number">04</span>
+          <h3>Prestasi Akademik</h3>
+          <p>Indeks Prestasi Kumulatif (IPK) saat ini: 3,58.</p>
+          <small>AKADEMIK</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>My <span>Portfolio</span></h2>
+      </div>
+      <div class="portfolio-filter reveal" role="group" aria-label="Filter portfolio">
+        <button class="filter-button active" data-filter="all">All</button>
+        <button class="filter-button" data-filter="web">Website</button>
+        <button class="filter-button" data-filter="design">Design</button>
+      </div>
+      <div class="portfolio-grid">
+        <article class="project-card reveal" data-category="web">
+          <div class="project-preview preview-one"><span>01</span></div>
+          <div class="project-info">
+            <div><span>WEB DEVELOPMENT</span><h3>Personal Digital CV</h3></div>
+            <button class="project-open" data-title="Personal Digital CV" data-description="Website portofolio pribadi responsif dengan tujuh section utama dan berbagai fitur interaktif.">↗</button>
+          </div>
+        </article>
+        <article class="project-card reveal" data-category="design">
+          <div class="project-preview preview-two"><span>02</span></div>
+          <div class="project-info">
+            <div><span>UI DESIGN</span><h3>Creative Interface</h3></div>
+            <button class="project-open" data-title="Creative Interface" data-description="Eksplorasi desain antarmuka yang berfokus pada hierarki visual, warna, dan kemudahan navigasi.">↗</button>
+          </div>
+        </article>
+        <article class="project-card reveal" data-category="web">
+          <div class="project-preview preview-three"><span>03</span></div>
+          <div class="project-info">
+            <div><span>WEB PROJECT</span><h3>Interactive Website</h3></div>
+            <button class="project-open" data-title="Interactive Website" data-description="Website interaktif yang menerapkan JavaScript untuk navigasi, filter konten, dan pengalaman pengguna.">↗</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">LET'S WORK TOGETHER</p>
+        <h2>Contact <span>Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Have a project or<br>opportunity in mind?</h3>
+          <p>Saya terbuka untuk diskusi, kolaborasi, dan kesempatan magang atau kerja.</p>
+          <div class="contact-details">
+            <a href="mailto:auranazwa8382@gmail.com">auranazwa8382@gmail.com</a>
+            <a href="tel:+6285658026397">+62 856-5802-6397</a>
+            <span>Pematang Setrak, Dusun 1</span>
+            <a href="https://github.com/Aura25" target="_blank" rel="noopener noreferrer">GitHub: Aura25</a>
+            <a href="https://instagram.com/auranazwa_25" target="_blank" rel="noopener noreferrer">Instagram: @auranazwa_25</a>
+          </div>
+          <button class="email-copy" id="emailCopy" data-email="auranazwa8382@gmail.com">
+            <span>Salin alamat email</span><strong id="copyLabel">Salin</strong>
+          </button>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label>Nama
+            <input type="text" name="name" placeholder="Nama Anda" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="email@domain.com" required>
+          </label>
+          <label>Pesan
+            <textarea name="message" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+          </label>
+          <button class="button primary" type="submit">Kirim Pesan <span>↗</span></button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home"><span>A</span>URA</a>
+    <p>© <span id="year"></span> Aura Nazwa. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Tutup">×</button>
+      <p class="eyebrow">PROJECT DETAIL</p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
