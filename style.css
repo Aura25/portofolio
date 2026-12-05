@@ -202,19 +202,21 @@ body.dark #portfolio .filter-button.active { color: #392633; background: #f8d7e3
 }
 .button.primary { color: var(--text); background: var(--accent); }
 .button.secondary { color: var(--text); background: transparent; border: 1px solid var(--line); }
-.socials { display: flex; gap: 8px; margin-top: 30px; }
+.socials { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
 .socials a {
-  width: 36px;
-  height: 36px;
-  display: grid;
-  place-items: center;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border: 1px solid #e8cad8;
-  border-radius: 50%;
+  border-radius: 999px;
   color: #6d2c5f;
   background: #f8d7e3;
+  padding: 0 14px;
   text-decoration: none;
   font-size: 11px;
   font-weight: 800;
+  white-space: nowrap;
   transition: .25s;
 }
 .socials a:hover { background: #e6a8c6; }
